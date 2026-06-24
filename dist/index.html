@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Grocery Planner - Organize Your Shopping & Streamline Your Budget</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Take control of your grocery shopping with My Grocery Planner. Create custom lists, track budgets in real time, analyze your spending stats, and schedule reminders. Available now on Android.">
+  <meta name="keywords" content="grocery planner, shopping list, budget tracker, grocery list app, smart grocery, meal planning, budget estimation">
+  <meta name="author" content="Muralisoftware">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mygroceryplanner.muralidev.com/">
+  <meta property="og:title" content="My Grocery Planner - Organize Your Shopping & Streamline Your Budget">
+  <meta property="og:description" content="Take control of your grocery shopping with My Grocery Planner. Create custom lists, track budgets in real time, analyze your spending stats, and schedule reminders.">
+  <meta property="og:image" content="https://mygroceryplanner.muralidev.com/assets/promo-banner.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="My Grocery Planner - Organize Your Shopping & Streamline Your Budget">
+  <meta property="twitter:description" content="Take control of your grocery shopping with My Grocery Planner. Create custom lists, track budgets in real time, analyze your spending stats, and schedule reminders.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheet -->
+  
+  <!-- Ionicons CDN -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script type="module" crossorigin src="/assets/index-BlMh4roT.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BXZEuiOw.css">
+</head>
+<body>
+
+  <!-- Background Glow Blobs -->
+  <div class="glow-blob blob-1"></div>
+  <div class="glow-blob blob-2"></div>
+  <div class="glow-blob blob-3"></div>
+
+  <!-- Header / Navigation -->
+  <header id="main-header">
+    <div class="container header-container">
+      <div class="logo">
+        <div class="logo-icon">
+          <ion-icon name="cart"></ion-icon>
+        </div>
+        <span class="logo-text">My Grocery Planner</span>
+      </div>
+      
+      <nav id="navbar">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#interactive-demo">Interactive Demo</a></li>
+          <li><a href="#budget-tool">Budget Calculator</a></li>
+          <li><a href="#downloads" class="btn-secondary nav-btn">Download</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="icon-btn" aria-label="Toggle Menu">
+          <ion-icon name="menu-outline"></ion-icon>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div id="mobile-nav" class="mobile-nav-overlay">
+    <button id="close-mobile-menu" class="icon-btn close-btn" aria-label="Close Menu">
+      <ion-icon name="close-outline"></ion-icon>
+    </button>
+    <ul class="mobile-nav-links">
+      <li><a href="#features" class="mobile-link">Features</a></li>
+      <li><a href="#interactive-demo" class="mobile-link">Interactive Demo</a></li>
+      <li><a href="#budget-tool" class="mobile-link">Budget Calculator</a></li>
+      <li><a href="#downloads" class="mobile-link btn-primary">Download Now</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="badge">
+          <ion-icon name="sparkles"></ion-icon>
+          <span>Now with Smart Budget Estimation</span>
+        </div>
+        <h1>Organize Your Shopping. <br><span class="gradient-text">Streamline Your Budget.</span></h1>
+        <p class="hero-lead">
+          Stop overspending and forgetting items. My Grocery Planner makes grocery runs seamless with dynamic shopping lists, real-time budget forecasting, custom reminders, and rich spending statistics.
+        </p>
+        
+        <div class="hero-buttons">
+          <a href="#downloads" class="btn-primary">
+            <ion-icon name="logo-google-playstore"></ion-icon>
+            <div class="btn-txt">
+              <span class="btn-sub">Get it on</span>
+              <span class="btn-main">Google Play</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="hero-stats-preview">
+          <div class="stat-item">
+            <span class="stat-number">10k+</span>
+            <span class="stat-label">Downloads</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">4.9★</span>
+            <span class="stat-label">User Rating</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">0</span>
+            <span class="stat-label">Forgotten Items</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive App Showcase Device -->
+      <div class="hero-visual">
+        <div class="phone-frame-wrapper">
+          <div class="phone-glow"></div>
+          <!-- Real 3D-effect CSS Phone Mockup -->
+          <div class="phone-container">
+            <div class="phone-speaker"></div>
+            <div class="phone-camera"></div>
+            <div class="phone-screen">
+              
+              <!-- Phone Status Bar -->
+              <div class="phone-status-bar">
+                <span class="status-time">09:41</span>
+                <div class="status-icons">
+                  <ion-icon name="wifi"></ion-icon>
+                  <ion-icon name="cellular"></ion-icon>
+                  <ion-icon name="battery-full"></ion-icon>
+                </div>
+              </div>
+
+              <!-- Phone Screens Container -->
+              <div class="phone-screens-wrapper">
+                
+                <!-- SCREEN 1: Home (Grocery Lists) -->
+                <div class="app-screen active" id="screen-home">
+                  <div class="app-header">
+                    <h2>My Grocery Lists</h2>
+                    <button class="app-icon-btn"><ion-icon name="add-circle"></ion-icon></button>
+                  </div>
+                  <div class="app-body">
+                    <div class="app-list-summary">
+                      <p>Active Lists (3)</p>
+                    </div>
+                    
+                    <!-- List Card 1 -->
+                    <div class="app-list-card" onclick="switchMockupScreen('detail')">
+                      <div class="list-card-header">
+                        <h3>Weekly Groceries</h3>
+                        <span class="list-tag urgent">High</span>
+                      </div>
+                      <div class="list-card-details">
+                        <span><ion-icon name="cube-outline"></ion-icon> 5 / 8 Items</span>
+                        <span>$21.90 est.</span>
+                      </div>
+                      <div class="progress-bar-wrapper">
+                        <div class="progress-bar-fill" style="width: 62.5%;"></div>
+                      </div>
+                    </div>
+
+                    <!-- List Card 2 -->
+                    <div class="app-list-card">
+                      <div class="list-card-header">
+                        <h3>Friday Night BBQ</h3>
+                        <span class="list-tag normal">Medium</span>
+                      </div>
+                      <div class="list-card-details">
+                        <span><ion-icon name="cube-outline"></ion-icon> 2 / 10 Items</span>
+                        <span>$45.00 est.</span>
+                      </div>
+                      <div class="progress-bar-wrapper">
+                        <div class="progress-bar-fill" style="width: 20%;"></div>
+                      </div>
+                    </div>
+
+                    <!-- List Card 3 -->
+                    <div class="app-list-card">
+                      <div class="list-card-header">
+                        <h3>Monthly Pantry Refill</h3>
+                        <span class="list-tag low">Low</span>
+                      </div>
+                      <div class="list-card-details">
+                        <span><ion-icon name="cube-outline"></ion-icon> 12 / 12 Items</span>
+                        <span>$87.50 est.</span>
+                      </div>
+                      <div class="progress-bar-wrapper">
+                        <div class="progress-bar-fill completed" style="width: 100%;"></div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="app-fab" onclick="alert('In the app, this opens a modal to create a new shopping list!')">
+                    <ion-icon name="add"></ion-icon>
+                  </div>
+                </div>
+
+                <!-- SCREEN 2: List Detail -->
+                <div class="app-screen" id="screen-detail">
+                  <div class="app-header detail-header">
+                    <button class="app-icon-btn back-btn" onclick="switchMockupScreen('home')">
+                      <ion-icon name="arrow-back"></ion-icon>
+                    </button>
+                    <h2>Weekly Groceries</h2>
+                    <span class="header-budget">$21.90</span>
+                  </div>
+                  
+                  <div class="app-body">
+                    <div class="detail-progress">
+                      <div class="detail-progress-info">
+                        <span>Checked items (5/8)</span>
+                        <span>62% Done</span>
+                      </div>
+                      <div class="progress-bar-wrapper">
+                        <div class="progress-bar-fill" style="width: 62.5%;"></div>
+                      </div>
+                    </div>
+
+                    <div class="items-list">
+                      <!-- Item 1 (Checked) -->
+                      <div class="item-row checked">
+                        <div class="item-checkbox checked">
+                          <ion-icon name="checkmark"></ion-icon>
+                        </div>
+                        <div class="item-details">
+                          <span class="item-name">Organic Whole Milk</span>
+                          <span class="item-meta">Dairy • Qty: 2 • $3.50</span>
+                        </div>
+                        <span class="item-price">$7.00</span>
+                      </div>
+
+                      <!-- Item 2 (Checked) -->
+                      <div class="item-row checked">
+                        <div class="item-checkbox checked">
+                          <ion-icon name="checkmark"></ion-icon>
+                        </div>
+                        <div class="item-details">
+                          <span class="item-name">Sourdough Bread</span>
+                          <span class="item-meta">Bakery • Qty: 1 • $4.50</span>
+                        </div>
+                        <span class="item-price">$4.50</span>
+                      </div>
+
+                      <!-- Item 3 (Unchecked) -->
+                      <div class="item-row">
+                        <div class="item-checkbox"></div>
+                        <div class="item-details">
+                          <span class="item-name">Fresh Broccoli Head</span>
+                          <span class="item-meta">Produce • Qty: 2 • $1.80</span>
+                        </div>
+                        <span class="item-price">$3.60</span>
+                      </div>
+
+                      <!-- Item 4 (Unchecked) -->
+                      <div class="item-row">
+                        <div class="item-checkbox"></div>
+                        <div class="item-details">
+                          <span class="item-name">Free-range Eggs (Dozen)</span>
+                          <span class="item-meta">Dairy • Qty: 1 • $4.80</span>
+                        </div>
+                        <span class="item-price">$4.80</span>
+                      </div>
+
+                      <!-- Item 5 (Unchecked) -->
+                      <div class="item-row">
+                        <div class="item-checkbox"></div>
+                        <div class="item-details">
+                          <span class="item-name">Spaghetti Pasta</span>
+                          <span class="item-meta">Pantry • Qty: 1 • $2.00</span>
+                        </div>
+                        <span class="item-price">$2.00</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="app-fab detail-fab">
+                    <ion-icon name="barcode-outline"></ion-icon>
+                  </div>
+                </div>
+
+                <!-- SCREEN 3: Statistics -->
+                <div class="app-screen" id="screen-stats">
+                  <div class="app-header">
+                    <h2>Shopping Stats</h2>
+                    <button class="app-icon-btn"><ion-icon name="analytics-outline"></ion-icon></button>
+                  </div>
+                  <div class="app-body scrollable">
+                    <div class="stats-grid">
+                      <div class="stats-card">
+                        <div class="stats-card-icon lists-icon">
+                          <ion-icon name="journal"></ion-icon>
+                        </div>
+                        <span class="stats-card-num">12</span>
+                        <span class="stats-card-label">Lists Created</span>
+                      </div>
+                      <div class="stats-card">
+                        <div class="stats-card-icon items-icon">
+                          <ion-icon name="checkmark-done-circle"></ion-icon>
+                        </div>
+                        <span class="stats-card-num">142</span>
+                        <span class="stats-card-label">Items Bought</span>
+                      </div>
+                    </div>
+
+                    <h3 class="screen-section-title">🔥 Most Purchased Items</h3>
+                    <div class="chart-box">
+                      <!-- Bar 1 -->
+                      <div class="chart-row">
+                        <span class="chart-label">Bananas</span>
+                        <div class="chart-bar-wrapper">
+                          <div class="chart-bar" style="width: 100%;"></div>
+                        </div>
+                        <span class="chart-value">24</span>
+                      </div>
+                      <!-- Bar 2 -->
+                      <div class="chart-row">
+                        <span class="chart-label">Milk</span>
+                        <div class="chart-bar-wrapper">
+                          <div class="chart-bar" style="width: 75%;"></div>
+                        </div>
+                        <span class="chart-value">18</span>
+                      </div>
+                      <!-- Bar 3 -->
+                      <div class="chart-row">
+                        <span class="chart-label">Eggs</span>
+                        <div class="chart-bar-wrapper">
+                          <div class="chart-bar" style="width: 62.5%;"></div>
+                        </div>
+                        <span class="chart-value">15</span>
+                      </div>
+                      <!-- Bar 4 -->
+                      <div class="chart-row">
+                        <span class="chart-label">Sourdough</span>
+                        <div class="chart-bar-wrapper">
+                          <div class="chart-bar" style="width: 50%;"></div>
+                        </div>
+                        <span class="chart-value">12</span>
+                      </div>
+                      <!-- Bar 5 -->
+                      <div class="chart-row">
+                        <span class="chart-label">Spinach</span>
+                        <div class="chart-bar-wrapper">
+                          <div class="chart-bar" style="width: 37.5%;"></div>
+                        </div>
+                        <span class="chart-value">9</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- SCREEN 4: Settings -->
+                <div class="app-screen" id="screen-settings">
+                  <div class="app-header">
+                    <h2>Settings</h2>
+                    <button class="app-icon-btn"><ion-icon name="options-outline"></ion-icon></button>
+                  </div>
+                  <div class="app-body scrollable">
+                    <!-- Setting Section 1 -->
+                    <div class="settings-section">
+                      <h4>Preferences</h4>
+                      <div class="settings-row">
+                        <div class="settings-row-left">
+                          <ion-icon name="notifications-outline"></ion-icon>
+                          <span>Push Notifications</span>
+                        </div>
+                        <div class="toggle-switch active">
+                          <div class="toggle-knob"></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Setting Section 2 -->
+                    <div class="settings-section">
+                      <h4>Reminders & Alerts</h4>
+                      <div class="settings-row">
+                        <div class="settings-row-left">
+                          <ion-icon name="alarm-outline"></ion-icon>
+                          <span>Daily Reminder</span>
+                        </div>
+                        <div class="toggle-switch active">
+                          <div class="toggle-knob"></div>
+                        </div>
+                      </div>
+                      <div class="settings-time-selector">
+                        <span>Time:</span>
+                        <span class="time-badge">09:00 AM</span>
+                      </div>
+                    </div>
+
+                    <!-- Setting Section 3 -->
+                    <div class="settings-section">
+                      <h4>Custom Favorites</h4>
+                      <div class="favorites-preview-list">
+                        <span class="fav-chip">Apples <ion-icon name="close-circle"></ion-icon></span>
+                        <span class="fav-chip">Butter <ion-icon name="close-circle"></ion-icon></span>
+                        <span class="fav-chip">Avocado <ion-icon name="close-circle"></ion-icon></span>
+                      </div>
+                      <div class="fav-input-group">
+                        <input type="text" placeholder="Add custom favorite..." class="mock-input" disabled>
+                        <button class="btn-mock-add"><ion-icon name="add"></ion-icon></button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Phone Bottom Navigation Bar -->
+              <div class="phone-bottom-nav">
+                <button class="tab-btn active" id="tab-home" onclick="switchMockupScreen('home')">
+                  <ion-icon name="journal"></ion-icon>
+                  <span>Lists</span>
+                </button>
+                <button class="tab-btn" id="tab-stats" onclick="switchMockupScreen('stats')">
+                  <ion-icon name="bar-chart"></ion-icon>
+                  <span>Stats</span>
+                </button>
+                <button class="tab-btn" id="tab-settings" onclick="switchMockupScreen('settings')">
+                  <ion-icon name="settings-sharp"></ion-icon>
+                  <span>Settings</span>
+                </button>
+              </div>
+
+            </div>
+            <div class="phone-home-button"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Demo Prompt -->
+  <section class="quick-callout">
+    <div class="container text-center">
+      <p class="callout-text">💡 <strong>Try It Out:</strong> Click the bottom tabs on the phone mockup or tap on <strong>"Weekly Groceries"</strong> to explore the app interface live!</p>
+    </div>
+  </section>
+
+  <!-- Features Grid Section -->
+  <section id="features" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Features</span>
+        <h2>Designed to Simplify Your Grocery Run</h2>
+        <p class="section-lead">A powerful suite of planning and budgeting features, engineered with high performance and zero complexity.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card glass-card">
+          <div class="feature-icon primary-gradient">
+            <ion-icon name="list-outline"></ion-icon>
+          </div>
+          <h3>Dynamic Shopping Lists</h3>
+          <p>Create multiple, independent grocery lists for different shops, occasions, or recipe preps. Track list completion at a glance with sleek visual progress indicators.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card glass-card">
+          <div class="feature-icon secondary-gradient">
+            <ion-icon name="cash-outline"></ion-icon>
+          </div>
+          <h3>Real-time Budget Estimation</h3>
+          <p>Input quantities, estimated unit prices, and priorities for each item. The app automatically compiles and outputs your list's total budget forecast before you step inside the store.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card glass-card">
+          <div class="feature-icon green-gradient">
+            <ion-icon name="stats-chart-outline"></ion-icon>
+          </div>
+          <h3>Detailed Analytics</h3>
+          <p>Get helpful visual insights on your habits. Track your total lists, total purchased items count, and view a dynamic dashboard showing your most frequently bought items.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card glass-card">
+          <div class="feature-icon purple-gradient">
+            <ion-icon name="heart-outline"></ion-icon>
+          </div>
+          <h3>Custom Favorite Items</h3>
+          <p>Keep a reusable library of favorite grocery items. Save your frequent items, complete with default categories, to add them into new lists in a single tap.</p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feature-card glass-card">
+          <div class="feature-icon orange-gradient">
+            <ion-icon name="notifications-outline"></ion-icon>
+          </div>
+          <h3>Smart Daily Reminders</h3>
+          <p>Never forget a grocery run. Schedule daily push notification reminders at customized times, or set instant timers to nudge you before you head out.</p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feature-card glass-card">
+          <div class="feature-icon pink-gradient">
+            <ion-icon name="contrast-outline"></ion-icon>
+          </div>
+          <h3>Adaptive Dark Theme</h3>
+          <p>Perfect for night shopping. Supports dark mode natively, matching your system settings automatically, styled with rich contrasts and reduced blue-light strain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Budget Calculator Section -->
+  <section id="budget-tool" class="section-padding bg-alt">
+    <div class="container">
+      <div class="budget-tool-layout">
+        <div class="budget-tool-info">
+          <span class="section-subtitle">Real-time Budget Planner</span>
+          <h2>Calculate Your Budget Before Shopping</h2>
+          <p>
+            Experience a core feature of the mobile app right here in your browser! Add grocery items, select categories, choose quantities, and specify prices. 
+          </p>
+          <p>
+            Our dynamic budget tool recalculates instantly, demonstrating how our mobile app predicts your total checkout receipt amount in real-time.
+          </p>
+          <div class="app-benefits-list">
+            <div class="benefit-item">
+              <ion-icon name="checkmark-circle" class="benefit-icon"></ion-icon>
+              <span>Add custom items with one-click quantity adjusting</span>
+            </div>
+            <div class="benefit-item">
+              <ion-icon name="checkmark-circle" class="benefit-icon"></ion-icon>
+              <span>Auto-calculates category distributions</span>
+            </div>
+            <div class="benefit-item">
+              <ion-icon name="checkmark-circle" class="benefit-icon"></ion-icon>
+              <span>Live budget forecasting with interactive total price</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="budget-tool-app glass-card">
+          <div class="tool-header">
+            <h3>Web Budget Forecaster</h3>
+            <button id="clear-budget-btn" class="text-btn">Clear All</button>
+          </div>
+          
+          <!-- Item Input Form -->
+          <form id="budget-form" class="tool-form" onsubmit="event.preventDefault(); addCalculatorItem();">
+            <div class="form-row">
+              <div class="form-group flex-2">
+                <label for="calc-name">Item Name</label>
+                <input type="text" id="calc-name" placeholder="e.g. Milk, Avocados" required>
+              </div>
+              <div class="form-group flex-1">
+                <label for="calc-category">Category</label>
+                <select id="calc-category">
+                  <option value="Produce">🥦 Produce</option>
+                  <option value="Dairy" selected>🥛 Dairy</option>
+                  <option value="Meat">🥩 Meat</option>
+                  <option value="Bakery">🍞 Bakery</option>
+                  <option value="Pantry">🥫 Pantry</option>
+                  <option value="Snacks">🍿 Snacks</option>
+                  <option value="Beverages">🥤 Beverages</option>
+                  <option value="Others">📦 Others</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group flex-1">
+                <label for="calc-price">Unit Price ($)</label>
+                <input type="number" id="calc-price" step="0.01" min="0" placeholder="0.00" required>
+              </div>
+              <div class="form-group flex-1">
+                <label>Quantity</label>
+                <div class="quantity-control">
+                  <button type="button" class="qty-btn" onclick="adjustCalcQty(-1)">-</button>
+                  <span id="calc-qty">1</span>
+                  <button type="button" class="qty-btn" onclick="adjustCalcQty(1)">+</button>
+                </div>
+              </div>
+              <div class="form-group flex-1 align-self-end">
+                <button type="submit" class="btn-primary form-submit-btn">Add Item</button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Budget Items List Table -->
+          <div class="calculator-table-wrapper">
+            <table class="calculator-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Category</th>
+                  <th>Qty</th>
+                  <th>Unit Price</th>
+                  <th>Total</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="calculator-items-body">
+                <!-- Javascript builds items here dynamically -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Total Board -->
+          <div class="tool-total-board">
+            <div class="total-row">
+              <span>Total Estimated Budget:</span>
+              <span class="total-price" id="calc-total-display">$0.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Screens Tabs Section -->
+  <section id="interactive-demo" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">App Preview</span>
+        <h2>Look Inside the App</h2>
+        <p class="section-lead">Tap the tabs below to instantly switch the screen on the 3D-effect phone mockup and see our intuitive user experience in action.</p>
+      </div>
+
+      <div class="preview-tabs-container">
+        <button class="preview-tab active" onclick="switchMockupScreen('home')">
+          <div class="tab-icon"><ion-icon name="journal-outline"></ion-icon></div>
+          <div class="tab-info">
+            <h4>Grocery Lists</h4>
+            <p>Multiple lists with progress tracker</p>
+          </div>
+        </button>
+
+        <button class="preview-tab" onclick="switchMockupScreen('detail')">
+          <div class="tab-icon"><ion-icon name="checkbox-outline"></ion-icon></div>
+          <div class="tab-info">
+            <h4>List Details</h4>
+            <p>Real-time estimation & check-offs</p>
+          </div>
+        </button>
+
+        <button class="preview-tab" onclick="switchMockupScreen('stats')">
+          <div class="tab-icon"><ion-icon name="analytics-outline"></ion-icon></div>
+          <div class="tab-info">
+            <h4>Analytics & Stats</h4>
+            <p>Insightful spending metrics & charts</p>
+          </div>
+        </button>
+
+        <button class="preview-tab" onclick="switchMockupScreen('settings')">
+          <div class="tab-icon"><ion-icon name="options-outline"></ion-icon></div>
+          <div class="tab-info">
+            <h4>Favorites & Settings</h4>
+            <p>Save custom items & themes</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="section-padding bg-alt">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Testimonials</span>
+        <h2>What Our Shoppers Are Saying</h2>
+        <p class="section-lead">Join thousands of smart shoppers who have transformed their shopping list chaos into simple, structured clarity.</p>
+      </div>
+
+      <div class="testimonials-slider">
+        <!-- Review 1 -->
+        <div class="testimonial-card glass-card">
+          <div class="stars">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+          <p class="review-text">"Before My Grocery Planner, I was constantly overspending on random snacks and forgetting primary meal items. The real-time budget forecasting is a game-changer! I know exactly what I'm spending before I reach the counter."</p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar reviewer-avatar-1">S</div>
+            <div class="reviewer-details">
+              <h4>Sarah Mitchell</h4>
+              <p>Verified User, Android Client</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card glass-card">
+          <div class="stars">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+          </div>
+          <p class="review-text">"Being able to save custom Favorites makes creating weekly lists insanely fast. It literally takes 2 minutes now. Also, the Dark Theme looks absolutely gorgeous during evening grocery trips!"</p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar reviewer-avatar-2">D</div>
+            <div class="reviewer-details">
+              <h4>David K.</h4>
+              <p>Verified User, Android Client</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card glass-card">
+          <div class="stars">
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star"></ion-icon>
+            <ion-icon name="star-half"></ion-icon>
+          </div>
+          <p class="review-text">"The shopping statistics dashboard showing my top-purchased items helped me analyze my nutrition habits and trim down unnecessary recurring costs. Excellent app, highly recommended!"</p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar reviewer-avatar-3">M</div>
+            <div class="reviewer-details">
+              <h4>Marcus Reynolds</h4>
+              <p>Verified User, Android Client</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download CTA Section -->
+  <section id="downloads" class="section-padding primary-gradient-section">
+    <div class="container text-center">
+      <h2>Get Started with My Grocery Planner Today</h2>
+      <p class="download-lead">Available on Android. Download now to organize your lists, budget like a pro, and shop stress-free.</p>
+      
+      <div class="download-buttons-group">
+        <a href="#" class="btn-primary btn-dark-theme" onclick="alert('Google Play Store link is a demonstration. Install the Expo APK to use My Grocery Planner!')">
+          <ion-icon name="logo-google-playstore"></ion-icon>
+          <div class="btn-txt">
+            <span class="btn-sub">Get it on</span>
+            <span class="btn-main">Google Play</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="expo-qr-preview">
+        <p>Or scan our Development QR Code to run directly on Expo Go</p>
+        <div class="qr-container-wrapper">
+          <div class="qr-box">
+            <!-- Simulated QR Code -->
+            <div class="simulated-qr">
+              <div class="qr-corner qr-tl"></div>
+              <div class="qr-corner qr-tr"></div>
+              <div class="qr-corner qr-bl"></div>
+              <div class="qr-center">
+                <ion-icon name="qr-code-outline"></ion-icon>
+              </div>
+            </div>
+          </div>
+          <span class="qr-label">expo.dev/@muralidev/my-grocery-planner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer id="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-icon">
+            <ion-icon name="cart"></ion-icon>
+          </div>
+          <span class="logo-text">My Grocery Planner</span>
+        </div>
+        <p>Your ultimate companion for quick, organized, and budget-friendly grocery shopping. Built with care by Muralisoftware.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+          <a href="#" aria-label="GitHub"><ion-icon name="logo-github"></ion-icon></a>
+          <a href="#" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="#" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#interactive-demo">Interactive Demo</a></li>
+          <li><a href="#budget-tool">Budget Calculator</a></li>
+          <li><a href="#downloads">Download App</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Developers</h4>
+        <ul>
+          <li><a href="#">Muralisoftware</a></li>
+          <li><a href="#">Expo Documentation</a></li>
+          <li><a href="#">GitHub Repo</a></li>
+          <li><a href="#">API Access</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 My Grocery Planner. All rights reserved. Designed for optimal mobile planning.</p>
+        <p>Made with ❤️ by Muralisoftware</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Web App JS Logic -->
+</body>
+</html>

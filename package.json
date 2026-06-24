@@ -1,0 +1,13 @@
+{
+  "name": "my-grocery-planner-web",
+  "version": "1.0.0",
+  "description": "Showcase website for My Grocery Planner app",
+  "scripts": {
+    "dev": "vite --port 3000 --host",
+    "start": "vite --port 3000 --host",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
